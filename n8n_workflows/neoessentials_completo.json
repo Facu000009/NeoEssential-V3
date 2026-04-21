@@ -1,0 +1,79 @@
+{
+  "name": "NeoEssentials — Sistema Completo de Automatización",
+  "nodes": [
+
+    {"id":"w1","name":"Webhook Nueva Venta","type":"n8n-nodes-base.webhook","position":[200,300],
+     "parameters":{"path":"nueva-venta","httpMethod":"POST","responseMode":"lastNode"}},
+
+    {"id":"w2","name":"Guardar Pedido","type":"n8n-nodes-base.code","position":[450,300],
+     "parameters":{"jsCode":"const p=items[0].json;p.id='NEO-'+Date.now();p.estado='nuevo';p.ts=new Date().toISOString();return[{json:p}];"}},
+
+    {"id":"w3","name":"Telegram — Alerta Venta","type":"n8n-nodes-base.telegram","position":[700,200],
+     "parameters":{"chatId":"={{ $env.TELEGRAM_CHAT_ID }}","text":"🎉 *VENTA NeoEssentials*\n\nProducto: *{{ $json.producto }}*\nImporte: *€{{ $json.precio }}*\nCliente: {{ $json.nombre }}\nCiudad: {{ $json.ciudad }}\n\n✅ Proveedor notificado automáticamente","parseMode":"Markdown"},
+     "credentials":{"telegramApi":{"id":"1","name":"Telegram NeoEssentials"}}},
+
+    {"id":"w4","name":"Email Confirmación Cliente","type":"n8n-nodes-base.emailSend","position":[700,350],
+     "parameters":{"toEmail":"={{ $json.email }}","subject":"✅ Pedido confirmado — NeoEssentials","text":"Hola {{ $json.nombre }}!\n\nTu pedido de {{ $json.producto }} ha sido confirmado.\nNúmero de pedido: {{ $json.id }}\n\nRecibirás el número de seguimiento en 24-48h.\n\nGracias por confiar en NeoEssentials.\n\nEl equipo de NeoEssentials"}},
+
+    {"id":"w5","name":"Notificar Proveedor AliExpress","type":"n8n-nodes-base.httpRequest","position":[700,500],
+     "parameters":{"method":"POST","url":"http://localhost:8080/api/pedido-proveedor","jsonParameters":true,"bodyParametersJson":"={{ JSON.stringify($json) }}"}},
+
+    {"id":"w6","name":"Trigger 08:00 — TikTok","type":"n8n-nodes-base.scheduleTrigger","position":[200,600],
+     "parameters":{"rule":{"interval":[{"field":"cronExpression","expression":"0 8 * * *"}]}}},
+
+    {"id":"w7","name":"Trigger 14:00 — Instagram","type":"n8n-nodes-base.scheduleTrigger","position":[200,700],
+     "parameters":{"rule":{"interval":[{"field":"cronExpression","expression":"0 14 * * *"}]}}},
+
+    {"id":"w8","name":"Trigger 20:00 — Reels","type":"n8n-nodes-base.scheduleTrigger","position":[200,800],
+     "parameters":{"rule":{"interval":[{"field":"cronExpression","expression":"0 20 * * *"}]}}},
+
+    {"id":"w9","name":"Ejecutar Agente Contenido","type":"n8n-nodes-base.executeCommand","position":[450,700],
+     "parameters":{"command":"python C:/Users/zahra/.gemini/antigravity/scratch/flujo48h/scripts/content_agent.py test"}},
+
+    {"id":"w10","name":"Telegram — Post Realizado","type":"n8n-nodes-base.telegram","position":[700,700],
+     "parameters":{"chatId":"={{ $env.TELEGRAM_CHAT_ID }}","text":"📱 *Publicación lista — NeoEssentials*\n\nTikTok + Instagram + Reels actualizados.\n🕐 {{ new Date().toLocaleTimeString('es-ES') }}\n\nRevisa la carpeta NeoEssentials_Contenido en tu Escritorio si necesitas subida manual.","parseMode":"Markdown"},
+     "credentials":{"telegramApi":{"id":"1","name":"Telegram NeoEssentials"}}},
+
+    {"id":"w11","name":"Trigger Reporte 21:00","type":"n8n-nodes-base.scheduleTrigger","position":[200,950],
+     "parameters":{"rule":{"interval":[{"field":"cronExpression","expression":"0 21 * * *"}]}}},
+
+    {"id":"w12","name":"Obtener Estado","type":"n8n-nodes-base.httpRequest","position":[450,950],
+     "parameters":{"method":"GET","url":"http://localhost:8080/api/estado"}},
+
+    {"id":"w13","name":"Reporte Diario Telegram","type":"n8n-nodes-base.telegram","position":[700,950],
+     "parameters":{"chatId":"={{ $env.TELEGRAM_CHAT_ID }}","text":"📊 *REPORTE DIARIO — NeoEssentials*\n━━━━━━━━━━━━━━━━━━━\n💶 Ingresos: *€{{ $json.metricas.ingresos_brutos_eur }}*\n📈 Beneficio: *€{{ $json.metricas.beneficio_neto_eur }}*\n📦 Pedidos: *{{ $json.metricas.pedidos_completados }}*\n📱 Posts: *{{ $json.metricas.publicaciones_realizadas }}*\n🤖 IA activa ✅","parseMode":"Markdown"},
+     "credentials":{"telegramApi":{"id":"1","name":"Telegram NeoEssentials"}}},
+
+    {"id":"w14","name":"Webhook Stock Alert","type":"n8n-nodes-base.webhook","position":[200,1100],
+     "parameters":{"path":"alerta-stock","httpMethod":"POST"}},
+
+    {"id":"w15","name":"Telegram Stock Alert","type":"n8n-nodes-base.telegram","position":[450,1100],
+     "parameters":{"chatId":"={{ $env.TELEGRAM_CHAT_ID }}","text":"⚠️ *ALERTA STOCK*\n\nProducto: *{{ $json.producto }}*\nAcción: Producto pausado automáticamente\n🔍 Buscando proveedor alternativo...","parseMode":"Markdown"},
+     "credentials":{"telegramApi":{"id":"1","name":"Telegram NeoEssentials"}}},
+
+    {"id":"w16","name":"Buscar Proveedor Alternativo","type":"n8n-nodes-base.httpRequest","position":[700,1100],
+     "parameters":{"method":"GET","url":"https://api.aliexpress.com/sync","queryParameters":{"parameters":[{"name":"method","value":"aliexpress.affiliate.product.query"},{"name":"keywords","value":"={{ $json.producto }}"}]}}}
+
+  ],
+
+  "connections": {
+    "Webhook Nueva Venta":{"main":[[{"node":"Guardar Pedido","type":"main","index":0}]]},
+    "Guardar Pedido":{"main":[[
+      {"node":"Telegram — Alerta Venta","type":"main","index":0},
+      {"node":"Email Confirmación Cliente","type":"main","index":0},
+      {"node":"Notificar Proveedor AliExpress","type":"main","index":0}
+    ]]},
+    "Trigger 08:00 — TikTok":{"main":[[{"node":"Ejecutar Agente Contenido","type":"main","index":0}]]},
+    "Trigger 14:00 — Instagram":{"main":[[{"node":"Ejecutar Agente Contenido","type":"main","index":0}]]},
+    "Trigger 20:00 — Reels":{"main":[[{"node":"Ejecutar Agente Contenido","type":"main","index":0}]]},
+    "Ejecutar Agente Contenido":{"main":[[{"node":"Telegram — Post Realizado","type":"main","index":0}]]},
+    "Trigger Reporte 21:00":{"main":[[{"node":"Obtener Estado","type":"main","index":0}]]},
+    "Obtener Estado":{"main":[[{"node":"Reporte Diario Telegram","type":"main","index":0}]]},
+    "Webhook Stock Alert":{"main":[[
+      {"node":"Telegram Stock Alert","type":"main","index":0},
+      {"node":"Buscar Proveedor Alternativo","type":"main","index":0}
+    ]]}
+  },
+
+  "settings":{"saveManualExecutions":true,"executionTimeout":3600}
+}

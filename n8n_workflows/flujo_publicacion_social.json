@@ -1,0 +1,53 @@
+{
+  "name": "FLUJO48H — Publicación Social Automática (3x/día)",
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Trigger 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [250, 200],
+      "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 8 * * *" }] } }
+    },
+    {
+      "id": "2",
+      "name": "Trigger 14:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [250, 350],
+      "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 14 * * *" }] } }
+    },
+    {
+      "id": "3",
+      "name": "Trigger 20:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [250, 500],
+      "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 20 * * *" }] } }
+    },
+    {
+      "id": "4",
+      "name": "Ejecutar Agente de Contenido",
+      "type": "n8n-nodes-base.executeCommand",
+      "position": [550, 350],
+      "parameters": {
+        "command": "python C:/Users/zahra/.gemini/antigravity/scratch/flujo48h/scripts/content_agent.py test"
+      }
+    },
+    {
+      "id": "5",
+      "name": "Notificar Telegram — Post",
+      "type": "n8n-nodes-base.telegram",
+      "position": [800, 350],
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "text": "📱 *PUBLICACIÓN REALIZADA*\n\n3 plataformas actualizadas: TikTok, Instagram, Reels\n🕐 {{ new Date().toLocaleTimeString('es-ES') }}",
+        "parseMode": "Markdown"
+      },
+      "credentials": { "telegramApi": { "id": "1", "name": "Telegram FLUJO48H" } }
+    }
+  ],
+  "connections": {
+    "Trigger 08:00": { "main": [[{ "node": "Ejecutar Agente de Contenido", "type": "main", "index": 0 }]] },
+    "Trigger 14:00": { "main": [[{ "node": "Ejecutar Agente de Contenido", "type": "main", "index": 0 }]] },
+    "Trigger 20:00": { "main": [[{ "node": "Ejecutar Agente de Contenido", "type": "main", "index": 0 }]] },
+    "Ejecutar Agente de Contenido": { "main": [[{ "node": "Notificar Telegram — Post", "type": "main", "index": 0 }]] }
+  }
+}

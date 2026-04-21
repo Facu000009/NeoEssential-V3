@@ -1,0 +1,71 @@
+{
+  "name": "FLUJO48H — Nueva Venta Completa",
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Webhook Entrada Pedido",
+      "type": "n8n-nodes-base.webhook",
+      "position": [250, 300],
+      "parameters": {
+        "path": "nueva-venta",
+        "responseMode": "lastNode",
+        "httpMethod": "POST"
+      }
+    },
+    {
+      "id": "2",
+      "name": "Guardar Pedido JSON",
+      "type": "n8n-nodes-base.code",
+      "position": [500, 300],
+      "parameters": {
+        "jsCode": "const pedido = $input.first().json;\nconst fs = require('fs');\nconst path = require('path');\nconst file = path.join(process.env.FLUJO48H_PATH || '.', 'data/pedidos.json');\nlet pedidos = [];\ntry { pedidos = JSON.parse(fs.readFileSync(file, 'utf8')); } catch(e) {}\npedido.estado = 'nuevo';\npedido.id = 'ORD-' + Date.now();\npedido.recibido_en = new Date().toISOString();\npedidos.push(pedido);\nfs.writeFileSync(file, JSON.stringify(pedidos, null, 2));\nreturn [{ json: pedido }];"
+      }
+    },
+    {
+      "id": "3",
+      "name": "Notificar Telegram — Venta",
+      "type": "n8n-nodes-base.telegram",
+      "position": [750, 200],
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "text": "🎉 *¡VENTA CONFIRMADA!*\n\nProducto: *{{ $json.producto }}*\nImporte: *€{{ $json.precio }}*\nCliente: {{ $json.cliente_email }}\n\n✅ Pedido al proveedor iniciado automáticamente.",
+        "parseMode": "Markdown"
+      },
+      "credentials": { "telegramApi": { "id": "1", "name": "Telegram FLUJO48H" } }
+    },
+    {
+      "id": "4",
+      "name": "Trigger Motor de Pedidos",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [750, 400],
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/procesar-pedido",
+        "jsonParameters": true,
+        "bodyParametersJson": "={{ JSON.stringify($json) }}"
+      }
+    },
+    {
+      "id": "5",
+      "name": "Email Confirmación Cliente",
+      "type": "n8n-nodes-base.emailSend",
+      "position": [1000, 300],
+      "parameters": {
+        "toEmail": "={{ $json.cliente_email }}",
+        "subject": "✅ Tu pedido ha sido confirmado — FLUJO 48H",
+        "text": "Hola! Tu pedido de {{ $json.producto }} ha sido confirmado. Te enviaremos el número de seguimiento en breve. Gracias por tu compra."
+      }
+    }
+  ],
+  "connections": {
+    "Webhook Entrada Pedido": { "main": [[{ "node": "Guardar Pedido JSON", "type": "main", "index": 0 }]] },
+    "Guardar Pedido JSON": {
+      "main": [[
+        { "node": "Notificar Telegram — Venta", "type": "main", "index": 0 },
+        { "node": "Trigger Motor de Pedidos", "type": "main", "index": 0 }
+      ]]
+    },
+    "Trigger Motor de Pedidos": { "main": [[{ "node": "Email Confirmación Cliente", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "saveManualExecutions": true, "executionTimeout": 3600 }
+}

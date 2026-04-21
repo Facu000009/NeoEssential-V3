@@ -1,0 +1,7 @@
+{
+  "iban_encrypted": "gAAAAABp5VxG569PF3oDKcaEWeu78H6hKhqe5eFBW8xk9qry39davMy5xz-jPafVYDjXmZGPoTKj-7r0RqnZwBvpheOP0HAvX0AUjWI38oPWc33lCoI8SDA=",
+  "banco": "Banco Santander",
+  "nota": "Solo descifrable localmente. Stripe requiere configuracion manual en stripe.com",
+  "instruccion_stripe": "Ve a stripe.com/es -> Configuracion -> Cuentas bancarias -> Anadir -> pega tu IBAN",
+  "guardado": "2026-04-20"
+}

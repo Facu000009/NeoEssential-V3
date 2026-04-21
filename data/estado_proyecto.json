@@ -1,0 +1,90 @@
+{
+  "proyecto": "NeoEssentials — Tienda Digital Autónoma",
+  "version": "1.3.0",
+  "marca": "NeoEssentials",
+  "ubicacion": "Tarragona, España",
+  "fecha_inicio": "2026-04-19T23:33:31+02:00",
+  "ultima_actualizacion": "2026-04-20T23:55:25.484865",
+  "fase_actual": "FASE 3 — NeoEssentials V1.3 Activa",
+  "porcentaje_completado": 80,
+  "urls": {
+    "tienda_cliente": "https://quickdrop-es.loca.lt",
+    "checkout": "https://quickdrop-es.loca.lt/checkout",
+    "panel_jefe": "https://quickdrop-es.loca.lt/panel",
+    "panel_movil": "https://quickdrop-es.loca.lt/movil",
+    "netlify_backup": "https://glistening-cuchufli-516fa0.netlify.app"
+  },
+  "accesos": {
+    "telegram_bot": "@tiendaiu_bot",
+    "escritorio": "CONTROL TOTAL - NEOESSENTIALS (en tu Escritorio)"
+  },
+  "configuracion": {
+    "moneda": "EUR",
+    "mercado": "España",
+    "objetivo_mensual_eur": 1500,
+    "objetivo_semanal_eur": 375,
+    "margen_minimo_pct": 60,
+    "presupuesto_marketing": 0
+  },
+  "modulos_activos": {
+    "servidor_flask": true,
+    "bot_telegram": true,
+    "cerebro_ia": true,
+    "motor_pedidos": true,
+    "agente_contenido": true,
+    "tienda_neoessentials": true,
+    "checkout_funcional": true,
+    "panel_movil": true,
+    "acceso_escritorio": true
+  },
+  "pendiente_usuario": [
+    "Configurar Stripe en stripe.com/es (15 min) — reemplaza modo simulado por cobros reales",
+    "Crear cuenta TikTok @neoessentials.es manualmente (5 min)",
+    "Crear cuenta Instagram @neoessentials.es manualmente (5 min)",
+    "Ejecutar scripts/content_agent.py una vez tengas las cuentas"
+  ],
+  "no_necesario": [
+    "IBAN — Stripe gestiona la conexión bancaria desde su panel de forma segura",
+    "Control del PC — los scripts automatizan todo sin necesidad de control de ratón"
+  ],
+  "productos": [
+    {
+      "id": "P001",
+      "nombre": "Masajeador Facial LED Pro",
+      "precio": 24.99,
+      "coste": 4.5,
+      "margen_pct": 82,
+      "activo": true
+    },
+    {
+      "id": "P002",
+      "nombre": "Organizador Cables Magnético",
+      "precio": 12.99,
+      "coste": 1.8,
+      "margen_pct": 86,
+      "activo": true
+    },
+    {
+      "id": "P003",
+      "nombre": "Mini Proyector Portátil HD",
+      "precio": 59.99,
+      "coste": 18.0,
+      "margen_pct": 70,
+      "activo": true
+    }
+  ],
+  "metricas": {
+    "ingresos_brutos_eur": 25.98,
+    "beneficio_neto_eur": 21.6,
+    "pedidos_pendientes": 0,
+    "pedidos_completados": 2,
+    "publicaciones_realizadas": 1,
+    "decisiones_ia": 0
+  },
+  "ia_estado": {
+    "activa": true,
+    "modo": "activo",
+    "modelo": "Groq LLaMA-3 (gratis)",
+    "ultimo_analisis": "2026-04-21T15:51:40.285208"
+  }
+}

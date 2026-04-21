@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoEssential — Tech Luxury & Viral Gadgets</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --primary-dark: #00a8cc;
+            --bg-dark: #0a0a0c;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --text-main: #ffffff;
+            --text-dim: rgba(255, 255, 255, 0.6);
+            --accent-gradient: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-dark); color: var(--text-main); overflow-x: hidden; line-height: 1.6; }
+
+        /* HEADER PRO */
+        header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: rgba(10, 10, 12, 0.8); backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .nav-top {
+            display: flex; align-items: center; justify-content: space-between;
+            max-width: 1400px; margin: 0 auto; padding: 15px 30px; gap: 40px;
+        }
+        .logo { 
+            font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.8rem;
+            background: var(--accent-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            display: flex; align-items: center; gap: 10px; cursor: pointer;
+        }
+        .logo img { height: 35px; }
+
+        .search-bar {
+            flex: 1; position: relative; max-width: 600px;
+        }
+        .search-bar input {
+            width: 100%; background: var(--glass); border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 12px 20px; border-radius: 50px; color: white; outline: none;
+            transition: 0.3s;
+        }
+        .search-bar input:focus { border-color: var(--primary); box-shadow: 0 0 15px rgba(0, 210, 255, 0.3); }
+
+        .nav-actions { display: flex; gap: 25px; align-items: center; }
+        .action-item { cursor: pointer; display: flex; flex-direction: column; align-items: center; font-size: 0.75rem; color: var(--text-dim); transition: 0.3s; }
+        .action-item:hover { color: var(--primary); }
+        .action-item svg { width: 24px; height: 24px; margin-bottom: 4px; stroke: currentColor; }
+
+        /* HERO VIRAL */
+        .hero {
+            padding: 160px 30px 100px; min-height: 85vh;
+            display: flex; align-items: center; justify-content: center;
+            background: radial-gradient(circle at top right, rgba(0, 210, 255, 0.1), transparent);
+            text-align: center;
+        }
+        .hero-content { max-width: 900px; }
+        .hero-tag {
+            display: inline-block; padding: 6px 15px; background: var(--glass);
+            border-radius: 50px; font-size: 0.8rem; font-weight: 600; color: var(--primary);
+            margin-bottom: 25px; border: 1px solid rgba(0, 210, 255, 0.3);
+        }
+        .hero h1 { font-family: 'Outfit', sans-serif; font-size: 4.5rem; font-weight: 800; line-height: 1.1; margin-bottom: 30px; letter-spacing: -2px; }
+        .hero h1 em { font-style: normal; color: var(--primary); }
+        .hero p { font-size: 1.2rem; color: var(--text-dim); margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+        .btn-main {
+            padding: 18px 45px; background: var(--accent-gradient); border: none;
+            border-radius: 50px; color: white; font-weight: 700; font-size: 1.1rem;
+            cursor: pointer; transition: 0.4s; box-shadow: 0 10px 30px rgba(0, 210, 255, 0.4);
+        }
+        .btn-main:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0, 210, 255, 0.6); }
+
+        /* GRID PRODUCTOS */
+        .section-title {
+            max-width: 1400px; margin: 80px auto 40px; padding: 0 30px;
+            display: flex; justify-content: space-between; align-items: flex-end;
+        }
+        .section-title h2 { font-family: 'Outfit', sans-serif; font-size: 2.2rem; font-weight: 800; }
+        
+        .products-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px; max-width: 1400px; margin: 0 auto; padding: 0 30px 100px;
+        }
+        .product-card {
+            background: var(--card-bg); border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 25px; padding: 20px; transition: 0.4s; position: relative;
+            cursor: pointer; overflow: hidden;
+        }
+        .product-card:hover { border-color: rgba(0, 210, 255, 0.4); background: rgba(255, 255, 255, 0.05); transform: translateY(-10px); }
+        
+        .product-img {
+            width: 100%; aspect-ratio: 1; border-radius: 20px; overflow: hidden; margin-bottom: 20px;
+            background: #111; display: flex; align-items: center; justify-content: center;
+        }
+        .product-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .product-card:hover .product-img img { scale: 1.1; }
+
+        .product-badge {
+            position: absolute; top: 20px; left: 20px; background: #ff3e3e;
+            padding: 4px 10px; border-radius: 5px; font-size: 0.7rem; font-weight: 800;
+        }
+
+        .product-name { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: white; }
+        .product-price { font-size: 1.4rem; font-weight: 800; color: var(--primary); margin-bottom: 15px; }
+        
+        .product-rating { display: flex; gap: 4px; color: #ffb800; font-size: 0.8rem; margin-bottom: 15px; }
+
+        /* BENEFICIOS */
+        .benefits {
+            background: var(--glass); padding: 60px 30px; border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .benefits-container {
+            max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;
+        }
+        .benefit-item { text-align: center; }
+        .benefit-item svg { width: 40px; height: 40px; margin-bottom: 15px; color: var(--primary); }
+        .benefit-item h4 { font-weight: 700; margin-bottom: 5px; }
+        .benefit-item p { font-size: 0.85rem; color: var(--text-dim); }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav-top { padding: 15px 20px; gap: 15px; }
+            .search-bar { display: none; } /* En móvil el buscador suele ser un icono o estar abajo */
+            .hero h1 { font-size: 2.8rem; }
+            .hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">
+            <img src="/img/logo.png" alt="NE Logo">
+            NEO ESSENTIAL
+        </div>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Buscar gadgets virales..." onkeyup="buscar()">
+        </div>
+
+        <div class="nav-actions">
+            <div class="action-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                Mi Cuenta
+            </div>
+            <div class="action-item" onclick="abrirCarrito()">
+                <div style="position: relative;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span id="cartCount" style="position: absolute; top: -5px; right: -8px; background: #ff3e3e; color: white; font-size: 0.6rem; padding: 2px 5px; border-radius: 10px;">0</span>
+                </div>
+                Carrito
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">OFERTA DE BIENVENIDA: PRODUCTOS DESDE €0,50</span>
+        <h1>Tecnología que<br/><em>Transforma</em></h1>
+        <p>NeoEssential: Gadgets virales seleccionados por expertos. Calidad premium, precios de fábrica.</p>
+        <button class="btn-main" onclick="verProducto('P_TEST')">Ver Oferta Destacada</button>
+    </div>
+</section>
+
+<div class="section-title">
+    <h2>Ofertas <em>Flash</em></h2>
+    <span style="color: #ff3e3e; font-weight: 800;">🔥 Termina pronto</span>
+</div>
+
+<!-- MODAL DE PRODUCTO (FICHA VIRAL) -->
+<div id="productModal" class="modal-overlay">
+    <div class="modal-card">
+        <span class="close-modal" onclick="cerrarModal()">&times;</span>
+        <div class="modal-grid-content">
+            <div class="modal-media">
+                <img id="modalImg" src="" alt="">
+                <div class="urgency-timer">🔥 Oferta termina en: <span id="timer">14:59</span></div>
+            </div>
+            <div class="modal-details">
+                <h2 id="modalTitle"></h2>
+                <div class="modal-price">
+                    <span id="modalPriceNow" class="price-now"></span>
+                    <span id="modalPriceOld" class="price-old"></span>
+                </div>
+                <p id="modalDesc" class="modal-description"></p>
+                
+                <div class="modal-specs">
+                    <h4>Especificaciones:</h4>
+                    <ul id="modalSpecList"></ul>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="btn-main" style="width: 100%;" onclick="anadirAlCarrito()">AÑADIR AL CARRITO</button>
+                    <button class="btn-buy-now" onclick="comprarAhora()">COMPRAR AHORA</button>
+                </div>
+                
+                <div class="trust-badges">
+                    <span>🛡️ Pago 100% Seguro</span>
+                    <span>📦 Envío 24/48h</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- DRAWER DEL CARRITO -->
+<div id="cartDrawer" class="cart-drawer">
+    <div class="drawer-header">
+        <h3>Tu Carrito</h3>
+        <span onclick="cerrarCarrito()" style="cursor:pointer; font-size: 1.5rem;">&times;</span>
+    </div>
+    <div id="cartItems" class="cart-items-container">
+        <!-- Items del carrito aquí -->
+    </div>
+    <div class="drawer-footer">
+        <div class="cart-total">Total: <span id="totalAmount">€0.00</span></div>
+        <button class="btn-main" style="width: 100%;" onclick="irAlCheckout()">FINALIZAR COMPRA</button>
+        <div style="margin-top: 20px; font-size: 0.7rem; text-align: center;">
+            <a href="/privacidad" style="color: var(--text-dim);">Privacidad</a> | 
+            <a href="/terminos" style="color: var(--text-dim);">Términos</a>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* ESTILOS ADICIONALES PARA MODAL Y CARRITO */
+    .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 2000; backdrop-filter: blur(10px); align-items: center; justify-content: center; }
+    .modal-card { background: #151518; max-width: 1000px; width: 90%; border-radius: 30px; position: relative; padding: 40px; border: 1px solid rgba(255,255,255,0.1); }
+    .modal-grid-content { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .modal-media img { width: 100%; border-radius: 20px; }
+    .urgency-timer { margin-top: 15px; color: #ff3e3e; font-weight: 800; text-align: center; background: rgba(255,62,62,0.1); padding: 10px; border-radius: 10px; }
+    .modal-price { margin: 20px 0; }
+    .price-now { font-size: 2.2rem; font-weight: 800; color: var(--primary); }
+    .price-old { font-size: 1.2rem; color: var(--text-dim); text-decoration: line-through; margin-left: 15px; }
+    .modal-description { color: var(--text-dim); margin-bottom: 25px; line-height: 1.5; }
+    .btn-buy-now { margin-top: 10px; background: white; color: black; border: none; padding: 15px; width: 100%; border-radius: 50px; font-weight: 800; cursor: pointer; transition: 0.3s; }
+    .btn-buy-now:hover { background: #eee; }
+
+    .cart-drawer { position: fixed; right: -400px; top: 0; width: 400px; height: 100%; background: #0a0a0c; z-index: 3000; transition: 0.4s; padding: 30px; border-left: 1px solid rgba(255,255,255,0.1); }
+    .cart-drawer.active { right: 0; }
+</style>
+
+<script>
+    async function cargarProductos(query = '') {
+        const res = await fetch(`/api/productos?q=${query}`);
+        const prods = await res.json();
+        let html = '';
+        prods.forEach(p => {
+            html += `
+            <div class="product-card" onclick="verProducto('${p.id}')">
+                <div class="product-badge">OFERTA</div>
+                <div class="product-img"><img src="${p.imagen}"></div>
+                <div class="product-name">${p.nombre}</div>
+                <div class="product-rating">⭐⭐⭐⭐⭐ <span>(128)</span></div>
+                <div class="product-price">€${p.precio}</div>
+            </div>`;
+        });
+        document.getElementById('productos').innerHTML = html;
+    }
+
+    function buscar() {
+        const q = document.getElementById('searchInput').value;
+        cargarProductos(q);
+    }
+
+    window.onload = () => cargarProductos();
+
+    const PRODUCTOS = {
+        "P001": { nombre: "LED Facial Pro V2", desc: "Terapia de luz fotónica avanzada para regeneración celular. El gadget viral definitivo para el cuidado de la piel.", precio: 24.99, old: 45.00, img: "/img/masajeador_1.png", specs: ["3 Modos LED", "Carga USB", "Ergonómico"] },
+        "P002": { nombre: "MagFlow Hub Magnético", desc: "Organiza tu setup con elegancia. Imanes de neodimio de alta potencia.", precio: 12.99, old: 19.99, img: "/img/cables_1.png", specs: ["Imanes N52", "Base Nano-succión", "5 Cables"] },
+        "P003": { nombre: "Vision HD Mini Projector", desc: "Cine en tu bolsillo. Resolución HD real con conectividad inalámbrica total.", precio: 59.99, old: 89.00, img: "/img/proyector_1.png", specs: ["1080p nativo", "Brillo 3000L", "WiFi 5G"] }
+    };
+
+    let carrito = [];
+    let currentPid = null;
+
+    function verProducto(pid) {
+        currentPid = pid;
+        const p = PRODUCTOS[pid];
+        document.getElementById('modalTitle').textContent = p.nombre;
+        document.getElementById('modalDesc').textContent = p.desc;
+        document.getElementById('modalImg').src = p.img;
+        document.getElementById('modalPriceNow').textContent = `€${p.precio}`;
+        document.getElementById('modalPriceOld').textContent = `€${p.old}`;
+        
+        let specHtml = "";
+        p.specs.forEach(s => specHtml += `<li>• ${s}</li>`);
+        document.getElementById('modalSpecList').innerHTML = specHtml;
+        
+        document.getElementById('productModal').style.display = 'flex';
+        iniciarTimer();
+    }
+
+    function cerrarModal() { document.getElementById('productModal').style.display = 'none'; }
+
+    function anadirAlCarrito() {
+        carrito.push(PRODUCTOS[currentPid]);
+        actualizarCarrito();
+        cerrarModal();
+        abrirCarrito();
+    }
+
+    function abrirCarrito() { document.getElementById('cartDrawer').classList.add('active'); }
+    function cerrarCarrito() { document.getElementById('cartDrawer').classList.remove('active'); }
+
+    function actualizarCarrito() {
+        document.getElementById('cartCount').textContent = carrito.length;
+        let html = "";
+        let total = 0;
+        carrito.forEach((item, index) => {
+            html += `<div class="cart-item" style="display:flex; gap:15px; margin-bottom:20px; align-items:center; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:15px;">
+                        <img src="${item.img}" style="width:60px; border-radius:10px;">
+                        <div style="flex:1;">
+                            <div style="font-weight:700;">${item.nombre}</div>
+                            <div style="color:var(--primary); font-weight:800;">€${item.precio}</div>
+                        </div>
+                        <span onclick="eliminar(${index})" style="cursor:pointer; color:#ff3e3e;">🗑️</span>
+                    </div>`;
+            total += item.precio;
+        });
+        document.getElementById('cartItems').innerHTML = html;
+        document.getElementById('totalAmount').textContent = `€${total.toFixed(2)}`;
+    }
+
+    function eliminar(index) {
+        carrito.splice(index, 1);
+        actualizarCarrito();
+    }
+
+    function iniciarTimer() {
+        let tiempo = 899;
+        const display = document.getElementById('timer');
+        const interval = setInterval(() => {
+            let m = Math.floor(tiempo / 60);
+            let s = tiempo % 60;
+            display.textContent = `${m}:${s < 10 ? '0'+s : s}`;
+            if(--tiempo < 0) clearInterval(interval);
+        }, 1000);
+    }
+    
+    async function irAlCheckout() {
+        alert("Redirigiendo a Checkout Seguro de Stripe...");
+        // Aquí conectaremos con la API de Stripe real
+    }
+</script>
+

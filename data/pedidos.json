@@ -1,0 +1,27 @@
+[
+  {
+    "id": "NEO-E93BEFC8",
+    "estado": "comprado_proveedor",
+    "producto_id": "P002",
+    "producto": "Organizador Cables Magnético",
+    "precio_venta": 12.99,
+    "precio_proveedor": 1.8,
+    "beneficio_neto": 10.8,
+    "cliente": {
+      "nombre": "facundo",
+      "email": "santillanfacundo145@gmail.com",
+      "telefono": "653630687",
+      "direccion": "rambla catalunya 9 ",
+      "ciudad": "tarragona , vila-seca",
+      "cp": "43480"
+    },
+    "pago": {
+      "metodo": "simulado",
+      "estado": "completado",
+      "timestamp": "2026-04-20T16:43:07.247096"
+    },
+    "recibido_en": "2026-04-20T16:43:07.248091",
+    "tracking": "AENEO-E93B",
+    "procesado_en": "2026-04-20T23:22:25.016841"
+  }
+]

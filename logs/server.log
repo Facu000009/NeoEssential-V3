@@ -1,0 +1,333 @@
+[2026-04-20 00:19:01] === FLUJO 48H Servidor iniciado en puerto 8080 ===
+[2026-04-20 00:29:36] === FLUJO 48H Servidor iniciado en puerto 8080 ===
+[2026-04-20 00:41:38] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 00:41:43] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-20 00:52:11] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 00:52:11] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-20 01:25:04] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 01:25:05] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-20 15:08:11] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 15:08:14] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-20 15:55:00] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 15:55:01] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-20 15:56:09] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 16:43:07] PEDIDO: NEO-E93BEFC8 — Organizador Cables Magnético €12.99
+[2026-04-20 16:55:41] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 17:06:23] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 17:06:49] Iniciando creación de sesión de Stripe...
+[2026-04-20 17:06:49] Stripe Session Error CRÍTICO: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+[2026-04-20 17:07:12] Iniciando creación de sesión de Stripe...
+[2026-04-20 17:07:12] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-20 17:07:14] Sesión creada con éxito: cs_live_a19VYU78CqqhWwA2kW4QIOhYyDoKyRVlAzcZOP7ioWW7e8V24mAC1DX2G5
+[2026-04-20 17:18:15] Iniciando creación de sesión de Stripe...
+[2026-04-20 17:18:15] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-20 17:18:16] Sesión creada con éxito: cs_live_a10jKGqbwCJAZmZ5q8DFPXwQePyi3rjtx8oVazF6r5tvgTreYbZRCfTIYh
+[2026-04-20 17:23:32] Iniciando creación de sesión de Stripe...
+[2026-04-20 17:23:32] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-20 17:23:32] Sesión creada con éxito: cs_live_a15yLF6jO58Zpsdq0lOr2r9RsTO0PGsMXeMfi9wHZRfPUiewfW5I6UXsh4
+[2026-04-20 22:10:32] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 22:17:24] Iniciando creación de sesión de Stripe...
+[2026-04-20 22:17:24] Creando sesión para producto: Organizador Cables Magnético (€12.99)
+[2026-04-20 22:17:27] Sesión creada con éxito: cs_live_a1Vuclpt4TmxDgOhk1Sqe3q6oaXz3ZCvXiY6WCtDLEJ8cEXCbnx9wjmKOw
+[2026-04-20 23:22:25] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 23:44:05] === NeoEssentials V2.0 iniciando ===
+[2026-04-20 23:52:02] Iniciando creación de sesión de Stripe...
+[2026-04-20 23:52:02] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-20 23:52:03] Sesión creada con éxito: cs_live_a1Iqc5nWnQrX28tq0sYQH4lVM5OxealUvD6647LPj3n9vOR7exLfmXRqCN
+[2026-04-21 00:00:56] === NeoEssentials V2.0 iniciando ===
+[2026-04-21 00:03:51] Iniciando creación de sesión de Stripe...
+[2026-04-21 00:03:51] Creando sesión para producto: Mini Proyector Portátil HD (€59.99)
+[2026-04-21 00:03:55] Sesión creada con éxito: cs_live_a191B7kpH7orrCCpRwZXudsAOnB3qVzn73Zhf2DLXACxovGZo7snz1s5A0
+[2026-04-21 09:22:12] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 09:22:12] Servidor escuchando en puerto 8080...
+[2026-04-21 09:22:14] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-21 09:28:28] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 09:28:28] Servidor escuchando en puerto 8080...
+[2026-04-21 09:28:28] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-21 09:34:37] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 09:34:37] Servidor escuchando en puerto 8080...
+[2026-04-21 09:34:37] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-21 09:38:14] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 09:38:14] Servidor escuchando en puerto 8080...
+[2026-04-21 09:38:14] Ngrok error: The ngrok process errored on start: authentication failed: Usage of ngrok requires a verified account and authtoken.\n\nSign up for an account: https://dashboard.ngrok.com/signup\nInstall your authtoken: https://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_4018\r\n. — usando localtunnel como backup
+[2026-04-21 09:51:58] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 09:51:58] AuthToken de NGROK configurado correctamente.
+[2026-04-21 09:51:58] Servidor escuchando en puerto 8080...
+[2026-04-21 09:51:59] Ngrok error: The ngrok process errored on start: authentication failed: The authtoken you specified does not look like a proper ngrok authtoken.\nYour authtoken: PENDIENTE_DE_FACU\nInstructions to install your authtoken are on your ngrok dashboard:\nhttps://dashboard.ngrok.com/get-started/your-authtoken\r\n\r\nERR_NGROK_105\r\n. — usando localtunnel como backup
+[2026-04-21 09:57:16] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 09:57:16] AuthToken de NGROK configurado correctamente.
+[2026-04-21 09:57:16] Servidor escuchando en puerto 8080...
+[2026-04-21 09:57:17] Ngrok activo: https://narrow-arbitrary-outboard.ngrok-free.dev
+[2026-04-21 10:00:37] Iniciando creación de sesión de Stripe...
+[2026-04-21 10:00:37] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-21 10:00:38] Sesión creada con éxito: cs_live_a13V49X5QqUiy9lnQAgvIBwJl6vqGv7qWYfs7w6v4iYDJX2X01BJ0YIN1Z
+[2026-04-21 10:19:16] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 10:19:17] AuthToken de NGROK configurado correctamente.
+[2026-04-21 10:19:17] Servidor escuchando en puerto 8080...
+[2026-04-21 10:19:17] Ngrok error: ngrok client exception, API returned 502: {"error_code":103,"status_code":502,"msg":"failed to start tunnel","details":{"err":"failed to start tunnel: The endpoint 'https://narrow-arbitrary-outboard.ngrok-free.dev' is already online. Either\n1. stop your existing endpoint first, or\n2. start both endpoints with `--pooling-enabled` to load balance between them.\r\n\r\nERR_NGROK_334\r\n"}}
+ — usando localtunnel como backup
+[2026-04-21 11:42:52] Iniciando creación de sesión de Stripe...
+[2026-04-21 11:42:52] Creando sesión para producto: Organizador Cables Magnético (€12.99)
+[2026-04-21 11:42:53] Sesión creada con éxito: cs_live_a1YNN3sPt2Pv8X5pcLNSSJmNVi8cJPoGAY9WszUd8MwPF8ZpIndN6d7o3F
+[2026-04-21 11:43:19] Iniciando creación de sesión de Stripe...
+[2026-04-21 11:43:19] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-21 11:43:20] Sesión creada con éxito: cs_live_a1l8RVKIi78aWdukeTed6T0299VlqQfaSBtVGboDAX2NcyJG128h0QkC01
+[2026-04-21 12:33:34] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 12:33:34] AuthToken de NGROK configurado correctamente.
+[2026-04-21 12:33:34] Servidor escuchando en puerto 8080...
+[2026-04-21 12:33:35] Ngrok error: ngrok client exception, API returned 502: {"error_code":103,"status_code":502,"msg":"failed to start tunnel","details":{"err":"failed to start tunnel: The endpoint 'https://narrow-arbitrary-outboard.ngrok-free.dev' is already online. Either\n1. stop your existing endpoint first, or\n2. start both endpoints with `--pooling-enabled` to load balance between them.\r\n\r\nERR_NGROK_334\r\n"}}
+ — usando localtunnel como backup
+[2026-04-21 13:23:25] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 13:23:25] AuthToken de NGROK configurado correctamente.
+[2026-04-21 13:23:25] Servidor escuchando en puerto 8080...
+[2026-04-21 13:23:25] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 13:24:05] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 13:24:05] AuthToken de NGROK configurado correctamente.
+[2026-04-21 13:24:05] Servidor escuchando en puerto 8080...
+[2026-04-21 13:24:06] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 14:19:43] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 14:19:43] AuthToken de NGROK configurado correctamente.
+[2026-04-21 14:19:43] Servidor escuchando en puerto 8080...
+[2026-04-21 14:19:44] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 14:30:38] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 14:30:38] AuthToken de NGROK configurado correctamente.
+[2026-04-21 14:30:38] Servidor escuchando en puerto 8080...
+[2026-04-21 14:30:39] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 14:45:19] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 14:45:19] AuthToken de NGROK configurado correctamente.
+[2026-04-21 14:45:19] Servidor escuchando en puerto 8080...
+[2026-04-21 14:45:20] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 14:49:26] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 14:49:26] AuthToken de NGROK configurado correctamente.
+[2026-04-21 14:49:26] Servidor escuchando en puerto 8080...
+[2026-04-21 14:49:27] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 14:53:04] Iniciando creación de sesión de Stripe...
+[2026-04-21 14:53:04] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-21 14:53:05] Sesión creada con éxito: cs_live_a1aaiijjWRJEowF1MZ3pBJeE6QrY44ygmY7u7ifERJvpbGpvGtwlT8dlW0
+[2026-04-21 14:54:36] Iniciando creación de sesión de Stripe...
+[2026-04-21 14:54:36] Creando sesión para producto: Masajeador Facial LED Pro (€24.99)
+[2026-04-21 14:54:36] Sesión creada con éxito: cs_live_a1dFlj7j2OzmWoYYuBij2T8172V3yMAYPL3wj0XUoS5Oc5TKMwhtep7dw5
+[2026-04-21 14:56:37] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 14:56:38] AuthToken de NGROK configurado correctamente.
+[2026-04-21 14:56:38] Servidor escuchando en puerto 8080...
+[2026-04-21 14:56:38] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:05:47] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:05:47] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:05:47] Servidor escuchando en puerto 8080...
+[2026-04-21 15:05:47] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:06:38] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:06:38] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:06:38] Servidor escuchando en puerto 8080...
+[2026-04-21 15:06:39] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:07:30] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:07:30] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:07:30] Servidor escuchando en puerto 8080...
+[2026-04-21 15:07:30] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:08:22] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:08:22] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:08:22] Servidor escuchando en puerto 8080...
+[2026-04-21 15:08:23] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:09:15] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:09:15] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:09:15] Servidor escuchando en puerto 8080...
+[2026-04-21 15:09:15] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:10:07] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:10:07] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:10:07] Servidor escuchando en puerto 8080...
+[2026-04-21 15:10:07] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:10:59] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:10:59] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:10:59] Servidor escuchando en puerto 8080...
+[2026-04-21 15:10:59] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:11:51] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:11:51] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:11:51] Servidor escuchando en puerto 8080...
+[2026-04-21 15:11:52] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:12:43] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:12:43] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:12:43] Servidor escuchando en puerto 8080...
+[2026-04-21 15:12:44] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:13:36] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:13:36] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:13:36] Servidor escuchando en puerto 8080...
+[2026-04-21 15:13:37] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:14:28] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:14:28] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:14:28] Servidor escuchando en puerto 8080...
+[2026-04-21 15:14:28] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:15:20] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:15:20] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:15:20] Servidor escuchando en puerto 8080...
+[2026-04-21 15:15:21] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:16:13] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:16:13] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:16:13] Servidor escuchando en puerto 8080...
+[2026-04-21 15:16:14] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:17:05] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:17:05] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:17:05] Servidor escuchando en puerto 8080...
+[2026-04-21 15:17:06] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:17:59] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:17:59] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:17:59] Servidor escuchando en puerto 8080...
+[2026-04-21 15:17:59] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:18:50] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:18:50] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:18:50] Servidor escuchando en puerto 8080...
+[2026-04-21 15:18:50] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:19:42] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:19:42] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:19:42] Servidor escuchando en puerto 8080...
+[2026-04-21 15:19:42] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:20:34] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:20:34] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:20:34] Servidor escuchando en puerto 8080...
+[2026-04-21 15:20:35] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:21:26] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:21:26] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:21:26] Servidor escuchando en puerto 8080...
+[2026-04-21 15:21:27] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:22:19] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:22:19] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:22:19] Servidor escuchando en puerto 8080...
+[2026-04-21 15:22:19] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:23:11] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:23:11] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:23:11] Servidor escuchando en puerto 8080...
+[2026-04-21 15:23:12] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:24:04] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:24:04] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:24:04] Servidor escuchando en puerto 8080...
+[2026-04-21 15:24:04] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:24:55] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:24:56] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:24:56] Servidor escuchando en puerto 8080...
+[2026-04-21 15:24:56] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:25:48] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:25:48] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:25:48] Servidor escuchando en puerto 8080...
+[2026-04-21 15:25:49] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:26:40] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:26:40] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:26:40] Servidor escuchando en puerto 8080...
+[2026-04-21 15:26:41] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:27:32] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:27:32] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:27:32] Servidor escuchando en puerto 8080...
+[2026-04-21 15:27:33] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:28:25] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:28:25] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:28:25] Servidor escuchando en puerto 8080...
+[2026-04-21 15:28:25] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:29:17] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:29:17] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:29:17] Servidor escuchando en puerto 8080...
+[2026-04-21 15:29:19] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:30:09] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:30:09] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:30:09] Servidor escuchando en puerto 8080...
+[2026-04-21 15:30:10] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:31:02] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:31:02] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:31:02] Servidor escuchando en puerto 8080...
+[2026-04-21 15:31:02] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:31:54] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:31:54] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:31:54] Servidor escuchando en puerto 8080...
+[2026-04-21 15:31:55] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:32:47] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:32:47] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:32:47] Servidor escuchando en puerto 8080...
+[2026-04-21 15:32:48] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:33:39] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:33:39] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:33:39] Servidor escuchando en puerto 8080...
+[2026-04-21 15:33:39] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:34:31] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:34:31] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:34:31] Servidor escuchando en puerto 8080...
+[2026-04-21 15:34:31] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:35:23] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:35:23] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:35:23] Servidor escuchando en puerto 8080...
+[2026-04-21 15:35:24] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:36:15] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:36:15] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:36:15] Servidor escuchando en puerto 8080...
+[2026-04-21 15:36:16] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:37:07] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:37:07] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:37:07] Servidor escuchando en puerto 8080...
+[2026-04-21 15:37:08] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:38:00] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:38:00] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:38:00] Servidor escuchando en puerto 8080...
+[2026-04-21 15:38:00] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:38:52] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:38:52] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:38:52] Servidor escuchando en puerto 8080...
+[2026-04-21 15:38:53] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:39:44] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:39:44] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:39:44] Servidor escuchando en puerto 8080...
+[2026-04-21 15:39:45] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:40:36] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:40:37] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:40:37] Servidor escuchando en puerto 8080...
+[2026-04-21 15:40:37] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:41:29] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:41:29] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:41:29] Servidor escuchando en puerto 8080...
+[2026-04-21 15:41:30] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:42:22] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:42:22] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:42:22] Servidor escuchando en puerto 8080...
+[2026-04-21 15:42:23] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:43:14] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:43:14] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:43:14] Servidor escuchando en puerto 8080...
+[2026-04-21 15:43:14] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:44:06] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:44:06] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:44:06] Servidor escuchando en puerto 8080...
+[2026-04-21 15:44:07] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:44:59] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:44:59] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:44:59] Servidor escuchando en puerto 8080...
+[2026-04-21 15:45:00] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:45:52] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:45:52] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:45:52] Servidor escuchando en puerto 8080...
+[2026-04-21 15:45:53] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:46:44] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:46:44] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:46:44] Servidor escuchando en puerto 8080...
+[2026-04-21 15:46:45] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:47:36] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:47:36] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:47:36] Servidor escuchando en puerto 8080...
+[2026-04-21 15:47:37] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:48:29] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:48:29] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:48:29] Servidor escuchando en puerto 8080...
+[2026-04-21 15:48:29] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:49:21] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:49:21] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:49:21] Servidor escuchando en puerto 8080...
+[2026-04-21 15:49:22] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:50:13] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:50:13] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:50:13] Servidor escuchando en puerto 8080...
+[2026-04-21 15:50:14] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:51:05] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:51:05] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:51:05] Servidor escuchando en puerto 8080...
+[2026-04-21 15:51:06] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:51:57] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:51:57] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:51:57] Servidor escuchando en puerto 8080...
+[2026-04-21 15:51:58] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup
+[2026-04-21 15:52:50] === NeoEssentials V2.2 — INICIO DE SISTEMAS ===
+[2026-04-21 15:52:50] AuthToken de NGROK configurado correctamente.
+[2026-04-21 15:52:50] Servidor escuchando en puerto 8080...
+[2026-04-21 15:52:50] Ngrok error: The ngrok process errored on start: authentication failed: Your account is limited to 3 simultaneous ngrok agent sessions.\nRun multiple endpoints at the same time from a single agent by defining them in your agent configuration file and running `ngrok start --all`.\nRead more about the agent configuration file: https://ngrok.com/docs/agent/config/ \nYou can view your current agent sessions in the dashboard: https://dashboard.ngrok.com/agents. Upgrade to a paid plan to remove this limit:\nhttps://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_108\r\n. — usando localtunnel como backup

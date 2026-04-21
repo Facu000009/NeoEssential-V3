@@ -1,0 +1,77 @@
+{
+  "name": "FLUJO48H — Reporte Diario + Alerta Stock",
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Trigger Reporte 21:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [250, 250],
+      "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 21 * * *" }] } }
+    },
+    {
+      "id": "2",
+      "name": "Leer Estado Proyecto",
+      "type": "n8n-nodes-base.readBinaryFile",
+      "position": [500, 250],
+      "parameters": {
+        "filePath": "C:/Users/zahra/.gemini/antigravity/scratch/flujo48h/data/estado_proyecto.json"
+      }
+    },
+    {
+      "id": "3",
+      "name": "Parsear JSON",
+      "type": "n8n-nodes-base.code",
+      "position": [700, 250],
+      "parameters": {
+        "jsCode": "const raw = $input.first().binary.data;\nconst decoded = Buffer.from(raw, 'base64').toString('utf8');\nconst state = JSON.parse(decoded);\nreturn [{ json: state }];"
+      }
+    },
+    {
+      "id": "4",
+      "name": "Generar Mensaje Reporte",
+      "type": "n8n-nodes-base.code",
+      "position": [900, 250],
+      "parameters": {
+        "jsCode": "const s = $input.first().json;\nconst m = s.metricas || {};\nconst obj = s.configuracion?.objetivo_semanal_eur || 1500;\nconst pct = obj > 0 ? ((m.beneficio_neto_eur || 0) / obj * 100).toFixed(1) : 0;\nconst msg = `📊 *REPORTE DIARIO — FLUJO 48H*\\n━━━━━━━━━━━━━━━━━━━━━━\\n💶 Ingresos: *€${(m.ingresos_brutos_eur||0).toFixed(2)}*\\n📈 Beneficio: *€${(m.beneficio_neto_eur||0).toFixed(2)}*\\n🎯 Objetivo semanal: ${pct}% de €${obj}\\n📦 Pedidos completados: *${m.pedidos_completados||0}*\\n📱 Publicaciones: *${m.publicaciones_realizadas||0}*\\n🤖 Decisiones IA: *${m.decisiones_ia||0}*\\n━━━━━━━━━━━━━━━━━━━━━━\\nSistema activo ✅`;\nreturn [{ json: { mensaje: msg } }];"
+      }
+    },
+    {
+      "id": "5",
+      "name": "Enviar Reporte Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "position": [1100, 250],
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "text": "={{ $json.mensaje }}",
+        "parseMode": "Markdown"
+      },
+      "credentials": { "telegramApi": { "id": "1", "name": "Telegram FLUJO48H" } }
+    },
+    {
+      "id": "6",
+      "name": "Webhook Alerta Stock",
+      "type": "n8n-nodes-base.webhook",
+      "position": [250, 500],
+      "parameters": { "path": "alerta-stock", "httpMethod": "POST" }
+    },
+    {
+      "id": "7",
+      "name": "Telegram Alerta Stock",
+      "type": "n8n-nodes-base.telegram",
+      "position": [550, 500],
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "text": "⚠️ *ALERTA DE STOCK*\n\nProducto: *{{ $json.producto }}*\nAcción IA: {{ $json.accion }}\n\n🤖 El sistema ha pausado las ventas de este producto automáticamente.",
+        "parseMode": "Markdown"
+      },
+      "credentials": { "telegramApi": { "id": "1", "name": "Telegram FLUJO48H" } }
+    }
+  ],
+  "connections": {
+    "Trigger Reporte 21:00": { "main": [[{ "node": "Leer Estado Proyecto", "type": "main", "index": 0 }]] },
+    "Leer Estado Proyecto": { "main": [[{ "node": "Parsear JSON", "type": "main", "index": 0 }]] },
+    "Parsear JSON": { "main": [[{ "node": "Generar Mensaje Reporte", "type": "main", "index": 0 }]] },
+    "Generar Mensaje Reporte": { "main": [[{ "node": "Enviar Reporte Telegram", "type": "main", "index": 0 }]] },
+    "Webhook Alerta Stock": { "main": [[{ "node": "Telegram Alerta Stock", "type": "main", "index": 0 }]] }
+  }
+}

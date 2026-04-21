@@ -1,0 +1,6 @@
+config.env
+__pycache__/
+*.pyc
+neoessential.db
+audit_system.log
+.env
